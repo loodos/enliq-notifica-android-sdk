@@ -1,0 +1,97 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.enliq",
+    "module": "analytics",
+    "version": "3.4.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "analytics-3.4.1.aar",
+          "url": "analytics-3.4.1.aar",
+          "size": 2272,
+          "sha512": "eb06d0ea848b4ccb7c9f36359065616b23ec18e4bd98ad20b43ee877a149e1d93775b029a314dd5165bbb96e446f209aee9f0a09ad0df8cfd1058f4b388f2c93",
+          "sha256": "c443d034d77a87f8b0aafc9a3a173f75ed9722ee99463ad7a5d6e71c18118815",
+          "sha1": "b91a63959ffe183556d66969f8e138c7dc32022f",
+          "md5": "26119c26f269dae2c501c922de6a1a45"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.enliq",
+          "module": "core",
+          "version": {
+            "requires": "3.4.1"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.16.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "analytics-3.4.1.aar",
+          "url": "analytics-3.4.1.aar",
+          "size": 2272,
+          "sha512": "eb06d0ea848b4ccb7c9f36359065616b23ec18e4bd98ad20b43ee877a149e1d93775b029a314dd5165bbb96e446f209aee9f0a09ad0df8cfd1058f4b388f2c93",
+          "sha256": "c443d034d77a87f8b0aafc9a3a173f75ed9722ee99463ad7a5d6e71c18118815",
+          "sha1": "b91a63959ffe183556d66969f8e138c7dc32022f",
+          "md5": "26119c26f269dae2c501c922de6a1a45"
+        }
+      ]
+    }
+  ]
+}

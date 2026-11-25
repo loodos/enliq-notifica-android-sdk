@@ -1,0 +1,167 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.enliq",
+    "module": "notifica",
+    "version": "3.4.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.enliq",
+          "module": "core",
+          "version": {
+            "requires": "3.4.1"
+          }
+        },
+        {
+          "group": "com.enliq",
+          "module": "analytics",
+          "version": {
+            "requires": "3.4.1"
+          }
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-messaging-ktx",
+          "version": {
+            "requires": "24.1.2"
+          }
+        },
+        {
+          "group": "com.huawei.hms",
+          "module": "push",
+          "version": {
+            "requires": "6.13.0.300"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "notifica-3.4.1.aar",
+          "url": "notifica-3.4.1.aar",
+          "size": 445537,
+          "sha512": "87e4df17b909dd7f94f450fa35d3662ecbe1f9fa5488905ac57b16b28ca1a71e44214ffd7e1a2f3388250824211525d61abc3371c17248cf1f6269417a9b2b3d",
+          "sha256": "7ffe569ebf2956a73cb05e8f256fdd328efbf060f205add72be3b303a31d2155",
+          "sha1": "233392c9e532e3a19b756a963d60ae89927ef52c",
+          "md5": "5e8c62c1981c563cdbcbf11db8609143"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.8.1"
+          }
+        },
+        {
+          "group": "androidx.media",
+          "module": "media",
+          "version": {
+            "requires": "1.7.0"
+          }
+        },
+        {
+          "group": "androidx.cardview",
+          "module": "cardview",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "androidx.room",
+          "module": "room-runtime",
+          "version": {
+            "requires": "2.8.3"
+          }
+        },
+        {
+          "group": "androidx.room",
+          "module": "room-ktx",
+          "version": {
+            "requires": "2.8.3"
+          }
+        },
+        {
+          "group": "com.enliq",
+          "module": "core",
+          "version": {
+            "requires": "3.4.1"
+          }
+        },
+        {
+          "group": "com.enliq",
+          "module": "analytics",
+          "version": {
+            "requires": "3.4.1"
+          }
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-messaging-ktx",
+          "version": {
+            "requires": "24.1.2"
+          }
+        },
+        {
+          "group": "com.huawei.hms",
+          "module": "push",
+          "version": {
+            "requires": "6.13.0.300"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "notifica-3.4.1.aar",
+          "url": "notifica-3.4.1.aar",
+          "size": 445537,
+          "sha512": "87e4df17b909dd7f94f450fa35d3662ecbe1f9fa5488905ac57b16b28ca1a71e44214ffd7e1a2f3388250824211525d61abc3371c17248cf1f6269417a9b2b3d",
+          "sha256": "7ffe569ebf2956a73cb05e8f256fdd328efbf060f205add72be3b303a31d2155",
+          "sha1": "233392c9e532e3a19b756a963d60ae89927ef52c",
+          "md5": "5e8c62c1981c563cdbcbf11db8609143"
+        }
+      ]
+    }
+  ]
+}
