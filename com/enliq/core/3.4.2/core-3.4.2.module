@@ -1,0 +1,139 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.enliq",
+    "module": "core",
+    "version": "3.4.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-3.4.2.aar",
+          "url": "core-3.4.2.aar",
+          "size": 222256,
+          "sha512": "e60a422d6e38e4ea7d1224a2388a654e1092668c4f8551e064f887b230e68875401a9753aefc6c838ae35a3f7edc2073e1e890355dcd309f886551b3d954112f",
+          "sha256": "45c8f8dbf53ceeee686456261170e51b0e39db83c64a0453ea7b751b0df4b9c5",
+          "sha1": "b99815c4853e12b3eb3b4c7252e71176283042de",
+          "md5": "f27a1757f7cf0d43a403fc1c2e79e5a1"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-base",
+          "version": {
+            "requires": "18.7.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.8.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-basement",
+          "version": {
+            "requires": "18.7.1"
+          }
+        },
+        {
+          "group": "com.huawei.hms",
+          "module": "opendevice",
+          "version": {
+            "requires": "6.13.0.300"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.16.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "androidx.security",
+          "module": "security-crypto",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "commons-net",
+          "module": "commons-net",
+          "version": {
+            "requires": "3.11.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-3.4.2.aar",
+          "url": "core-3.4.2.aar",
+          "size": 222256,
+          "sha512": "e60a422d6e38e4ea7d1224a2388a654e1092668c4f8551e064f887b230e68875401a9753aefc6c838ae35a3f7edc2073e1e890355dcd309f886551b3d954112f",
+          "sha256": "45c8f8dbf53ceeee686456261170e51b0e39db83c64a0453ea7b751b0df4b9c5",
+          "sha1": "b99815c4853e12b3eb3b4c7252e71176283042de",
+          "md5": "f27a1757f7cf0d43a403fc1c2e79e5a1"
+        }
+      ]
+    }
+  ]
+}
