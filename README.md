@@ -2,7 +2,7 @@
 
 Push notifications, an inbox and notification channels for Android apps, by Enliq. Works with Firebase Cloud Messaging and Huawei Push Kit.
 
-The latest version is **3.4.1**. It needs Android 7.0 (API 24) or newer.
+The latest version is **3.4.2**. It needs Android 7.0 (API 24) or newer.
 
 ## Install
 
@@ -29,7 +29,7 @@ dependencyResolutionManagement {
 ```kotlin
 // app/build.gradle.kts
 dependencies {
-    implementation("com.enliq:notifica:3.4.1")
+    implementation("com.enliq:notifica:3.4.2")
 }
 ```
 
